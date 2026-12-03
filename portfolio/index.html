@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshvardhan — AI &amp; ML Engineer</title>
+    <meta name="description" content="Portfolio of Harshvardhan — AI & ML Engineer and B.Tech CSE (AI & ML) undergraduate at Lovely Professional University. Projects in AI/ML, IoT systems, data analytics, and web engineering.">
+    <meta name="author" content="Harshvardhan">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Harshvardhan — AI & ML Engineer">
+    <meta property="og:description" content="AI & ML Engineer solving real-world problems using AI and MLOps.">
+
+    <!-- Google Fonts: Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicon (Inline SVG Monogram) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='7' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-weight='700' font-size='22'%3EH%3C/text%3E%3C/svg%3E">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Light Engineering Backdrop Layers -->
+    <div class="bg-ambient-wash" aria-hidden="true"></div>
+    <canvas class="bg-canvas" id="bgCanvas" aria-hidden="true"></canvas>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- Top Sticky Header -->
+    <header class="site-header" id="siteHeader">
+        <nav class="nav-wrap" aria-label="Primary Navigation">
+            <a href="#top" class="brand">
+                <span class="brand-mark" aria-hidden="true">H</span>
+                <span class="brand-text">
+                    <span class="brand-name">Harshvardhan</span>
+                    <span class="brand-role">AI &amp; ML Engineer</span>
+                </span>
+            </a>
+
+            <ul class="nav-links" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-mobile-footer">
+                    <div class="nav-mobile-socials">
+                        <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i><span>GitHub</span></a>
+                        <a href="https://www.linkedin.com/in/harshvardhan-9b03aa37a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+                        <a href="https://www.instagram.com/harshhhh._93" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+                        <a href="mailto:sutharharshvardhan180@gmail.com" aria-label="Email"><i class="far fa-envelope"></i><span>Mail</span></a>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="nav-socials" aria-label="Quick Social Links">
+                    <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/harshvardhan-9b03aa37a" target="_blank" rel="noopener noreferrer" class="icon-btn" title="LinkedIn" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.instagram.com/harshhhh._93" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Instagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="mailto:sutharharshvardhan180@gmail.com" class="icon-btn" title="Email Harshvardhan" aria-label="Email">
+                        <i class="far fa-envelope"></i>
+                    </a>
+                </div>
+
+                <button type="button" class="btn btn-secondary btn-sm" id="openCvModalBtn">
+                    <i class="far fa-file-pdf"></i>
+                    <span>CV</span>
+                </button>
+
+                <a href="#contact" class="btn btn-primary btn-sm nav-contact-cta">Contact</a>
+
+                <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    </header>
+
+    <main id="top">
+        <!-- =================================================================
+             HERO SECTION (Light Engineering Spec Layout — Zero Photo)
+             ================================================================= -->
+        <section class="hero-section">
+            <div class="container hero-single">
+                <div class="hero-main">
+                    <h1 class="hero-title">
+                        Harshvardhan
+                    </h1>
+
+                    <p class="hero-tagline">
+                        AI &amp; ML Engineer
+                    </p>
+                    <p class="hero-subline mono">
+                        Machine Learning · Data Analytics · Web Systems
+                    </p>
+
+                    <p class="hero-summary">
+                        Computer Science undergraduate specializing in <strong>Artificial Intelligence &amp; Machine Learning</strong> at <strong>Lovely Professional University</strong>. Focused on solving real-world problems using <strong>AI</strong> and <strong>MLOps</strong>—turning intelligent models into scalable, reliable software systems. Driven by hands-on experimentation, clean engineering, and taking practical ideas from prototype to deployment.
+                    </p>
+
+                    <div class="hero-cta-row">
+                        <a href="Harshvardhan_CV.pdf" download="Harshvardhan_CV.pdf" class="btn btn-primary">
+                            <i class="fas fa-download"></i>
+                            <span>Download CV (PDF)</span>
+                        </a>
+                        <button type="button" class="btn btn-secondary" id="heroPreviewCvBtn">
+                            <i class="far fa-eye"></i>
+                            <span>Preview CV</span>
+                        </button>
+                        <a href="#projects" class="btn btn-ghost">
+                            <span>View Projects</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Explicit Social & Direct Mail Channel Strip -->
+                    <div class="hero-channels">
+                        <span class="channels-label mono">CONNECT</span>
+                        <div class="channels-list">
+                            <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer" class="channel-chip">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/harshvardhan-9b03aa37a" target="_blank" rel="noopener noreferrer" class="channel-chip">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://www.instagram.com/harshhhh._93" target="_blank" rel="noopener noreferrer" class="channel-chip">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="mailto:sutharharshvardhan180@gmail.com" class="channel-chip">
+                                <i class="far fa-envelope"></i>
+                                <span>Email</span>
+                            </a>
+                            <button type="button" class="channel-chip copy-btn" data-clipboard="sutharharshvardhan180@gmail.com" title="Copy Email Address">
+                                <i class="far fa-copy"></i>
+                                <span>Copy Mail</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             01. ABOUT SECTION
+             ================================================================= -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index mono">01 / ABOUT</span>
+                    <h2 class="section-title">Engineering Background</h2>
+                    <p class="section-subtitle">Focused on intelligent software, data analysis, and clean engineering architecture.</p>
+                </div>
+
+                <div class="about-layout">
+                    <div class="card about-narrative reveal">
+                        <p>
+                            I am pursuing a <strong>Bachelor of Technology in Computer Science &amp; Engineering (AI &amp; ML)</strong> at <strong>Lovely Professional University, Punjab</strong>. Originally from <strong>Jalore, Rajasthan</strong>, I built an early interest in analytical problem-solving, intelligent software, and computer systems.
+                        </p>
+                        <p>
+                            Across coursework and independent builds, I work across the stack—from microcontroller firmware in <strong>Arduino C/C++</strong> and real-time sensor telemetry to <strong>Python/Streamlit</strong> data dashboards and responsive browser applications.
+                        </p>
+                        <p>
+                            I practice algorithms and coding fundamentals consistently on <strong>LeetCode</strong>, <strong>HackerRank</strong>, and <strong>TopCoder</strong> while building prototypes designed for clarity, reliability, and practical utility.
+                        </p>
+                    </div>
+
+                    <div class="about-facts-grid reveal">
+                        <div class="fact-tile">
+                            <span class="fact-icon"><i class="fas fa-graduation-cap"></i></span>
+                            <span class="fact-label mono">SPECIALIZATION</span>
+                            <strong class="fact-value">AI &amp; Machine Learning</strong>
+                        </div>
+                        <div class="fact-tile">
+                            <span class="fact-icon"><i class="fas fa-microchip"></i></span>
+                            <span class="fact-label mono">SYSTEMS &amp; IOT</span>
+                            <strong class="fact-value">Sensors, MCU &amp; Telemetry</strong>
+                        </div>
+                        <div class="fact-tile">
+                            <span class="fact-icon"><i class="fas fa-chart-line"></i></span>
+                            <span class="fact-label mono">DATA ANALYTICS</span>
+                            <strong class="fact-value">Pandas, NumPy &amp; Streamlit</strong>
+                        </div>
+                        <div class="fact-tile">
+                            <span class="fact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span class="fact-label mono">HOMETOWN</span>
+                            <strong class="fact-value">Jalore, Rajasthan</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             02. SKILLS SECTION
+             ================================================================= -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index mono">02 / SKILLS</span>
+                    <h2 class="section-title">Technical Matrix</h2>
+                    <p class="section-subtitle">Programming languages, web technologies, development platforms, and core competencies from my CV.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="card skill-card reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-code mono">CAT-01</span>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <p class="skill-desc">Core languages for systems programming, algorithmic problem-solving, and data pipelines.</p>
+                        <div class="tag-list">
+                            <span class="tech-tag tech-tag-strong">C++</span>
+                            <span class="tech-tag tech-tag-strong">Python</span>
+                            <span class="tech-tag tech-tag-strong">C</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-code mono">CAT-02</span>
+                            <h3>Web &amp; Software Technologies</h3>
+                        </div>
+                        <p class="skill-desc">Full-spectrum language familiarity and front-end engineering technologies.</p>
+                        <div class="tag-list">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TypeScript / JavaScript</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Go (Golang)</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Ruby</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-code mono">CAT-03</span>
+                            <h3>Tools &amp; Platforms</h3>
+                        </div>
+                        <p class="skill-desc">Daily development environments, hardware IDEs, version control, and competitive coding platforms.</p>
+                        <div class="tag-list">
+                            <span class="tech-tag">GitHub</span>
+                            <span class="tech-tag">Visual Studio Code</span>
+                            <span class="tech-tag">Arduino IDE</span>
+                            <span class="tech-tag">LinkedIn</span>
+                            <span class="tech-tag">LeetCode</span>
+                            <span class="tech-tag">HackerRank</span>
+                            <span class="tech-tag">TopCoder</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card reveal">
+                        <div class="skill-card-head">
+                            <span class="skill-code mono">CAT-04</span>
+                            <h3>Engineering Soft Skills</h3>
+                        </div>
+                        <p class="skill-desc">Collaborative execution and structured analytical approach across team and solo builds.</p>
+                        <div class="tag-list">
+                            <span class="tech-tag">Problem-Solving</span>
+                            <span class="tech-tag">Critical Thinking</span>
+                            <span class="tech-tag">Team Player</span>
+                            <span class="tech-tag">Adaptability</span>
+                            <span class="tech-tag">Multi-Tasking</span>
+                            <span class="tech-tag">Energetic Ownership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             03. PROJECTS SECTION
+             ================================================================= -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-index mono">03 / PROJECTS</span>
+                        <h2 class="section-title">Selected Engineering Work</h2>
+                        <p class="section-subtitle">Hardware prototypes, analytics dashboards, and web applications built and documented.</p>
+                    </div>
+
+                    <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+                        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (4)</button>
+                        <button type="button" class="filter-btn" data-filter="iot" role="tab" aria-selected="false">IoT &amp; Systems</button>
+                        <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data &amp; AI</button>
+                        <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Apps</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- PRJ-01: IoT-Based 360° Radar System -->
+                    <article class="card project-card reveal" data-category="iot">
+                        <div class="project-top">
+                            <div class="project-meta-left">
+                                <span class="project-icon" aria-hidden="true"><i class="fas fa-broadcast-tower"></i></span>
+                                <span class="project-id mono">PRJ-01</span>
+                                <span class="project-cat">IoT Systems</span>
+                            </div>
+                            <span class="project-date mono">Feb 2026 – Mar 2026</span>
+                        </div>
+
+                        <h3 class="project-title">IoT-Based 360° Radar System with Environmental Monitoring</h3>
+
+                        <ul class="project-bullets">
+                            <li>Developed a 360° radar system to detect objects, measure distance, and monitor temperature and humidity in real time using Arduino, HC-SR04 ultrasonic sensor, 28BYJ-48 stepper motor, and DHT22 sensor.</li>
+                            <li>Integrated Arduino C/C++, ULN2003 motor driver, LEDs, buzzer, Processing IDE, and serial communication with <strong>Normal Tracking</strong> and <strong>Smart Tracking</strong> modes for live visualization and alerts.</li>
+                            <li>Built a working prototype demonstrating 360° spatial scanning, sensor integration, motor control, and real-time telemetry monitoring.</li>
+                        </ul>
+
+                        <div class="project-footer">
+                            <div class="project-tags">
+                                <span>Arduino C/C++</span>
+                                <span>HC-SR04</span>
+                                <span>28BYJ-48 &amp; ULN2003</span>
+                                <span>DHT22</span>
+                                <span>Processing IDE</span>
+                                <span>Serial Comm</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                    <i class="fas fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRJ-02: SmartSave -->
+                    <article class="card project-card reveal" data-category="iot web">
+                        <div class="project-top">
+                            <div class="project-meta-left">
+                                <span class="project-icon" aria-hidden="true"><i class="fas fa-bolt"></i></span>
+                                <span class="project-id mono">PRJ-02</span>
+                                <span class="project-cat">Design Thinking &amp; IoT</span>
+                            </div>
+                            <span class="project-date mono">Nov 2026</span>
+                        </div>
+
+                        <h3 class="project-title">SmartSave – Smart Campus Energy Management System</h3>
+
+                        <ul class="project-bullets">
+                            <li>Identified electricity wastage in classrooms and shared campus spaces and engineered an occupancy-based solution for automatic control of lights and fans.</li>
+                            <li>Developed an interactive web-based prototype demonstrating room occupancy monitoring, appliance status, automatic switching scenarios, and energy-management controls.</li>
+                            <li>Applied the <strong>Design Thinking</strong> methodology—user research, problem identification, ideation, prototyping, and user testing—to build a practical campus energy-saving solution.</li>
+                        </ul>
+
+                        <div class="project-footer">
+                            <div class="project-tags">
+                                <span>Design Thinking</span>
+                                <span>Occupancy Automation</span>
+                                <span>HTML / CSS / JS</span>
+                                <span>Energy Telemetry</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/HarshStr18/Smart-Campus-Energy-Management" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fab fa-github"></i>
+                                    <span>Repository</span>
+                                    <i class="fas fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRJ-03: Movie Ratings & Viewer Preferences Analysis -->
+                    <article class="card project-card reveal" data-category="data">
+                        <div class="project-top">
+                            <div class="project-meta-left">
+                                <span class="project-icon" aria-hidden="true"><i class="fas fa-chart-column"></i></span>
+                                <span class="project-id mono">PRJ-03</span>
+                                <span class="project-cat">Data Analytics &amp; Python</span>
+                            </div>
+                            <span class="project-date mono">2026</span>
+                        </div>
+
+                        <h3 class="project-title">Analysis of Movie Ratings and Viewer Preferences for Understanding Popularity Patterns</h3>
+
+                        <ul class="project-bullets">
+                            <li>Developed an interactive movie analytics dashboard using <strong>Python</strong> and <strong>Streamlit</strong> to analyze MovieLens datasets, explore viewer preferences, and surface popularity and genre trends.</li>
+                            <li>Utilized <strong>Pandas</strong> and <strong>NumPy</strong> for data preprocessing, statistical analysis, rating calculations, and data aggregation.</li>
+                            <li>Implemented <strong>Matplotlib</strong> visualizations, movie search, rating comparisons, and interactive insights for entertainment trend exploration.</li>
+                        </ul>
+
+                        <div class="project-footer">
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Streamlit</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>Matplotlib</span>
+                                <span>MovieLens</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/HarshStr18/AI-Projects" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                    <i class="fas fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRJ-04: Harshvardhan Calculator -->
+                    <article class="card project-card reveal" data-category="web">
+                        <div class="project-top">
+                            <div class="project-meta-left">
+                                <span class="project-icon" aria-hidden="true"><i class="fas fa-calculator"></i></span>
+                                <span class="project-id mono">PRJ-04</span>
+                                <span class="project-cat">Web Development</span>
+                            </div>
+                            <span class="project-date mono">Aug 2026 – Sep 2026</span>
+                        </div>
+
+                        <h3 class="project-title">Harshvardhan Calculator | Web Development Project</h3>
+
+                        <ul class="project-bullets">
+                            <li>Developed a full-screen, responsive web calculator supporting both basic arithmetic and scientific calculations with a clean, user-friendly interface in HTML, CSS, and JavaScript.</li>
+                            <li>Implemented interactive calculation controls, keyboard input support, calculation history, dark/light theme switching, percentage operations, and scientific functions.</li>
+                            <li>Demonstrated clean front-end architecture using DOM manipulation, modular event handling, and responsive viewport styling.</li>
+                        </ul>
+
+                        <div class="project-footer">
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>DOM &amp; Events</span>
+                                <span>Responsive UI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                    <i class="fas fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             04. CERTIFICATES SECTION
+             ================================================================= -->
+        <section class="section section-alt" id="certificates">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index mono">04 / CREDENTIALS</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <p class="section-subtitle">Verified technical and project management credentials from Coursera and Infosys Springboard.</p>
+                </div>
+
+                <div class="certs-grid">
+                    <div class="card cert-card reveal">
+                        <div class="cert-meta">
+                            <span class="cert-issuer">Coursera</span>
+                            <span class="cert-date mono">Feb 2026</span>
+                        </div>
+                        <h3 class="cert-name">Python Programming Fundamentals</h3>
+                        <p class="cert-summary">Core competencies in object-oriented programming, data structures, algorithms, and modular Python design.</p>
+                        <a href="https://drive.google.com/file/d/1XECCDIaWZI6GxaqeTFiDyyXnhBOsuCm6/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-link">
+                            <span>Verify Certificate</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <div class="card cert-card reveal">
+                        <div class="cert-meta">
+                            <span class="cert-issuer">Coursera</span>
+                            <span class="cert-date mono">Feb 2026</span>
+                        </div>
+                        <h3 class="cert-name">Introduction to Internet of Things</h3>
+                        <p class="cert-summary">Sensor telemetry, microcontroller architecture, actuator control, and real-time sensor integration.</p>
+                        <a href="https://drive.google.com/file/d/1pTbHUAvQ36yN8qXqY29bb1yfn9OrtNkj/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-link">
+                            <span>Verify Certificate</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <div class="card cert-card reveal">
+                        <div class="cert-meta">
+                            <span class="cert-issuer">Infosys Springboard</span>
+                            <span class="cert-date mono">Feb 2026</span>
+                        </div>
+                        <h3 class="cert-name">Introduction to AI</h3>
+                        <p class="cert-summary">Artificial intelligence paradigms, machine learning foundations, neural network concepts, and automated reasoning.</p>
+                        <a href="https://drive.google.com/file/d/1vQyhPZooUs9B0QyfZkLAQcLYcwkZJTWU/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-link">
+                            <span>Verify Certificate</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <div class="card cert-card reveal">
+                        <div class="cert-meta">
+                            <span class="cert-issuer">Infosys Springboard</span>
+                            <span class="cert-date mono">Feb 2026</span>
+                        </div>
+                        <h3 class="cert-name">C Programming Comprehensive Training Bundle</h3>
+                        <p class="cert-summary">Systems programming fundamentals, pointers, manual memory management, bitwise operations, and algorithmic logic.</p>
+                        <a href="https://drive.google.com/file/d/1JgJwHC7ccaQOTGDtT6D1GFr4AcV5640o/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-link">
+                            <span>Verify Certificate</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <div class="card cert-card reveal">
+                        <div class="cert-meta">
+                            <span class="cert-issuer">Infosys Springboard</span>
+                            <span class="cert-date mono">Jan 2026</span>
+                        </div>
+                        <h3 class="cert-name">Project Time Management — Training</h3>
+                        <p class="cert-summary">Milestone planning, sprint scheduling, workflow execution, and structured risk mitigation.</p>
+                        <a href="https://drive.google.com/file/d/16E-qRxJ5g2xzmE8Q9NM9-GPYkG707qWl/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-link">
+                            <span>Verify Certificate</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <div class="card cert-card reveal">
+                        <div class="cert-meta">
+                            <span class="cert-issuer">Infosys Springboard</span>
+                            <span class="cert-date mono">Jan 2026</span>
+                        </div>
+                        <h3 class="cert-name">Time Management</h3>
+                        <p class="cert-summary">Prioritization frameworks, execution discipline, and focused personal engineering productivity.</p>
+                        <a href="https://drive.google.com/file/d/1zB0lQ0YeeWxifoIgpGvD7v41hpiE3GQ1/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-link">
+                            <span>Verify Certificate</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             05. EDUCATION SECTION
+             ================================================================= -->
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index mono">05 / EDUCATION</span>
+                    <h2 class="section-title">Academic Record</h2>
+                    <p class="section-subtitle">Formal computer science education and secondary schooling background.</p>
+                </div>
+
+                <div class="edu-list">
+                    <div class="card edu-row reveal">
+                        <div class="edu-left">
+                            <span class="edu-period mono">2025 – 2029 (Present)</span>
+                            <span class="edu-score mono">B.Tech · AI &amp; ML</span>
+                        </div>
+                        <div class="edu-main">
+                            <h3>Bachelor of Technology — Computer Science &amp; Engineering (AI &amp; ML)</h3>
+                            <p class="edu-school">Lovely Professional University · Phagwara, Punjab</p>
+                            <p class="edu-detail">Coursework focused on Data Structures &amp; Algorithms, Machine Learning Foundations, Python &amp; C++ Systems Programming, and Software Engineering.</p>
+                        </div>
+                    </div>
+
+                    <div class="card edu-row reveal">
+                        <div class="edu-left">
+                            <span class="edu-period mono">Apr 2024</span>
+                            <span class="edu-score mono">86.20%</span>
+                        </div>
+                        <div class="edu-main">
+                            <h3>Senior Secondary Education (Class XII)</h3>
+                            <p class="edu-school">Mayur Public Senior Secondary School · Jalore, Rajasthan</p>
+                            <p class="edu-detail">Completed higher secondary studies in Science and Mathematics with strong analytical foundations.</p>
+                        </div>
+                    </div>
+
+                    <div class="card edu-row reveal">
+                        <div class="edu-left">
+                            <span class="edu-period mono">Apr 2022</span>
+                            <span class="edu-score mono">87.33%</span>
+                        </div>
+                        <div class="edu-main">
+                            <h3>Secondary Education (Class X)</h3>
+                            <p class="edu-school">Alok Vidhya Mandir Secondary School · Jalore, Rajasthan</p>
+                            <p class="edu-detail">Completed secondary matriculation across Science, Mathematics, and foundational computing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             06. CONTACT SECTION
+             ================================================================= -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index mono">06 / CONTACT</span>
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p class="section-subtitle">Open to engineering internships, research collaborations, and software/IoT builds.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-left reveal">
+                        <div class="card contact-channels-card">
+                            <h3 class="contact-card-title">Direct Channels</h3>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="far fa-envelope"></i></div>
+                                <div class="contact-item-body">
+                                    <span class="contact-label mono">EMAIL</span>
+                                    <a href="mailto:sutharharshvardhan180@gmail.com" class="contact-value">sutharharshvardhan180@gmail.com</a>
+                                </div>
+                                <button type="button" class="icon-btn copy-btn" data-clipboard="sutharharshvardhan180@gmail.com" title="Copy Email" aria-label="Copy Email">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="contact-item-body">
+                                    <span class="contact-label mono">MOBILE</span>
+                                    <a href="tel:+918459456795" class="contact-value">+91 8459456795</a>
+                                </div>
+                                <button type="button" class="icon-btn copy-btn" data-clipboard="+918459456795" title="Copy Mobile Number" aria-label="Copy Mobile Number">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fas fa-location-dot"></i></div>
+                                <div class="contact-item-body">
+                                    <span class="contact-label mono">LOCATION</span>
+                                    <span class="contact-value">Phagwara, Punjab &amp; Jalore, Rajasthan</span>
+                                </div>
+                            </div>
+
+                            <div class="social-grid">
+                                <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer" class="social-tile">
+                                    <i class="fab fa-github"></i>
+                                    <div>
+                                        <strong>GitHub</strong>
+                                        <span class="mono">@HarshStr18</span>
+                                    </div>
+                                </a>
+                                <a href="https://www.linkedin.com/in/harshvardhan-9b03aa37a" target="_blank" rel="noopener noreferrer" class="social-tile">
+                                    <i class="fab fa-linkedin-in"></i>
+                                    <div>
+                                        <strong>LinkedIn</strong>
+                                        <span class="mono">harshvardhan</span>
+                                    </div>
+                                </a>
+                                <a href="https://www.instagram.com/harshhhh._93" target="_blank" rel="noopener noreferrer" class="social-tile">
+                                    <i class="fab fa-instagram"></i>
+                                    <div>
+                                        <strong>Instagram</strong>
+                                        <span class="mono">@harshhhh._93</span>
+                                    </div>
+                                </a>
+                                <a href="mailto:sutharharshvardhan180@gmail.com" class="social-tile">
+                                    <i class="far fa-envelope"></i>
+                                    <div>
+                                        <strong>Send Mail</strong>
+                                        <span class="mono">Direct Email</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-right reveal">
+                        <form class="card contact-form" id="contactForm">
+                            <h3 class="contact-card-title">Send a Message</h3>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName" class="form-label">Name</label>
+                                    <input type="text" id="contactName" class="form-input" placeholder="Your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail" class="form-label">Email</label>
+                                    <input type="email" id="contactEmail" class="form-input" placeholder="you@company.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject" class="form-label">Subject</label>
+                                <input type="text" id="contactSubject" class="form-input" placeholder="Internship / Project Collaboration" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage" class="form-label">Message</label>
+                                <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="Write your message here..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                                <i class="far fa-paper-plane"></i>
+                                <span>Compose Email</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <span class="mono footer-copy">&copy; 2026 Harshvardhan · B.Tech CSE (AI &amp; ML)</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/harshvardhan-9b03aa37a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/harshhhh._93" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="mailto:sutharharshvardhan180@gmail.com">Email</a>
+                <a href="#top" class="back-top">Top &uarr;</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive CV Preview Modal -->
+    <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle" hidden>
+        <div class="modal-dialog">
+            <div class="modal-head">
+                <div class="modal-title-wrap">
+                    <span class="mono modal-tag">DOCUMENT · UPDATED CV</span>
+                    <h2 id="cvModalTitle">Harshvardhan — Curriculum Vitae</h2>
+                </div>
+                <div class="modal-actions">
+                    <a href="Harshvardhan_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <span>Open PDF</span>
+                    </a>
+                    <a href="Harshvardhan_CV.pdf" download="Harshvardhan_CV.pdf" class="btn btn-primary btn-sm">
+                        <i class="fas fa-download"></i>
+                        <span>Download PDF</span>
+                    </a>
+                    <button type="button" class="icon-btn" id="closeCvModalBtn" data-modal-close aria-label="Close CV Preview">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <article class="cv-sheet">
+                    <header class="cv-sheet-head">
+                        <div>
+                            <h3>Harshvardhan</h3>
+                            <p class="cv-sheet-role mono">AI &amp; ML Engineer · B.Tech CSE (AI &amp; ML)</p>
+                            <p class="cv-sheet-links">
+                                <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/harshvardhan-9b03aa37a" target="_blank" rel="noopener noreferrer">linkedin.com/in/harshvardhan-9b03aa37a</a></span>
+                                <span><strong>GitHub:</strong> <a href="https://github.com/HarshStr18" target="_blank" rel="noopener noreferrer">github.com/HarshStr18</a></span>
+                            </p>
+                        </div>
+                        <div class="cv-sheet-contact">
+                            <span><strong>Email:</strong> <a href="mailto:sutharharshvardhan180@gmail.com">sutharharshvardhan180@gmail.com</a></span>
+                            <span><strong>Mobile:</strong> +91 8459456795</span>
+                        </div>
+                    </header>
+
+                    <section class="cv-sheet-sec">
+                        <h4>SKILLS</h4>
+                        <dl class="cv-dl">
+                            <dt>Languages:</dt><dd>C++, Python, C</dd>
+                            <dt>Web Technologies:</dt><dd>Python, TypeScript / JavaScript, PHP, Ruby, Go (Golang), Java, C#, HTML, CSS, JavaScript</dd>
+                            <dt>Tools/Platforms:</dt><dd>GitHub, LinkedIn, Visual Studio Code, Arduino IDE, Top Coder, LeetCode, HackerRank</dd>
+                            <dt>Soft Skills:</dt><dd>Problem-Solving, Team Player, Critical Thinking, Energetic, Adaptability, Multi-Tasking</dd>
+                        </dl>
+                    </section>
+
+                    <section class="cv-sheet-sec">
+                        <h4>PROJECTS</h4>
+                        <div class="cv-entry">
+                            <div class="cv-entry-head">
+                                <strong>1. IoT-Based 360° Radar System with Environmental Monitoring</strong>
+                                <span class="mono">Feb 2026 – Mar 2026</span>
+                            </div>
+                            <ul>
+                                <li>Developed a 360° radar system to detect objects, measure distance, and monitor temperature and humidity in real time using Arduino, HC-SR04 ultrasonic sensor, 28BYJ-48 stepper motor, and DHT22 sensor.</li>
+                                <li>Integrated Arduino C/C++, ULN2003 motor driver, LEDs, buzzer, Processing IDE, and serial communication, with Normal Tracking and Smart Tracking modes.</li>
+                                <li>Built a working prototype capable of 360° object detection, distance measurement, environmental monitoring, and real-time visualization.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-entry">
+                            <div class="cv-entry-head">
+                                <strong>2. Harshvardhan Calculator | Web Development Project</strong>
+                                <span class="mono">Aug 2026 – Sep 2026</span>
+                            </div>
+                            <ul>
+                                <li>Developed a full-screen, responsive web calculator to perform basic arithmetic and scientific calculations using HTML, CSS, and JavaScript.</li>
+                                <li>Implemented interactive calculation buttons, keyboard input support, calculation history, dark/light theme switching, percentage operations, and scientific functions.</li>
+                                <li>Demonstrated practical skills in JavaScript programming, DOM manipulation, event handling, and responsive web design.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-entry">
+                            <div class="cv-entry-head">
+                                <strong>3. Analysis of Movie Ratings and Viewer Preferences for Understanding Popularity Patterns and Entertainment Trends</strong>
+                                <span class="mono">2026</span>
+                            </div>
+                            <ul>
+                                <li>Developed an interactive movie analytics dashboard using Python and Streamlit to analyze MovieLens datasets, explore viewer preferences, and identify movie popularity and genre trends.</li>
+                                <li>Utilized Pandas and NumPy for data preprocessing, statistical analysis, rating calculations, and data aggregation.</li>
+                                <li>Implemented Matplotlib visualizations, movie search, rating comparisons, and interactive insights.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-entry">
+                            <div class="cv-entry-head">
+                                <strong>4. SmartSave – Smart Campus Energy Management System</strong>
+                                <span class="mono">Nov 2026</span>
+                            </div>
+                            <ul>
+                                <li>Identified electricity wastage in classrooms and shared campus spaces and designed an occupancy-based solution for automatic control of lights and fans.</li>
+                                <li>Developed an interactive web-based prototype demonstrating room occupancy monitoring, appliance status, automatic switching scenarios, and energy-management features.</li>
+                                <li>Applied the Design Thinking methodology (user research, problem identification, ideation, prototyping, and user testing).</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="cv-sheet-sec">
+                        <h4>CERTIFICATES</h4>
+                        <ul class="cv-cert-list">
+                            <li><span>Time Management | Infosys Springboard</span><span class="mono">Jan 2026</span></li>
+                            <li><span>Project Time Management - Project Time Management Training | Infosys Springboard</span><span class="mono">Jan 2026</span></li>
+                            <li><span>C Programming Comprehensive Training Bundle | Infosys Springboard</span><span class="mono">Feb 2026</span></li>
+                            <li><span>Python Programming Fundamentals | Coursera</span><span class="mono">Feb 2026</span></li>
+                            <li><span>Introduction to Internet of Things | Coursera</span><span class="mono">Feb 2026</span></li>
+                            <li><span>Introduction to AI | Infosys Springboard</span><span class="mono">Feb 2026</span></li>
+                        </ul>
+                    </section>
+
+                    <section class="cv-sheet-sec">
+                        <h4>EDUCATION</h4>
+                        <div class="cv-edu-list">
+                            <div class="cv-entry-head">
+                                <div><strong>Lovely Professional University</strong> — B.Tech, Computer Science and Engineering (AI &amp; ML)</div>
+                                <span class="mono">Phagwara, Punjab · 2025 – Present</span>
+                            </div>
+                            <div class="cv-entry-head">
+                                <div><strong>Mayur Public Senior Secondary School</strong> — Senior Secondary (12th), Percentage: 86.20%</div>
+                                <span class="mono">Jalore, Rajasthan · Apr 2024</span>
+                            </div>
+                            <div class="cv-entry-head">
+                                <div><strong>Alok Vidhya Mandir Secondary School</strong> — Secondary (10th), Percentage: 87.33%</div>
+                                <span class="mono">Jalore, Rajasthan · Apr 2022</span>
+                            </div>
+                        </div>
+                    </section>
+                </article>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Back-to-Top Button -->
+    <button type="button" class="back-to-top-fab" id="backToTopBtn" aria-label="Back to top" title="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
